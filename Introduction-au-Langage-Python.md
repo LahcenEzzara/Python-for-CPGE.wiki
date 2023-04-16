@@ -103,22 +103,32 @@ Output :
 ```Python
 <class 'int'>
 ```
-Cad n est une variable de type entier (int).
+Cad `n` est une variable de type entier ( `int` ).
 
-Python est un langage au typage dynamique.
-Cad vous n'avez pas besoin de déclarer le type d'une variable avant de l'utiliser. Le type de variable est déterminé automatiquement à l'exécution en fonction de la valeur que vous lui attribuez.
+Python est un langage au **typage dynamique**.
+
+Cad vous n'avez pas besoin de **déclarer** le type d'une variable avant de l'utiliser. Le type de variable est **déterminé automatiquement** à l'exécution en fonction de la valeur que vous lui attribuez.
+
 Exemples :
+```Python
 Nom='Python'
 type(Nom)
+```
+Output :
+```Python
 <class 'str'>
-
+```
+```Python
 age=32
 type(age)
+```
+Output :
+```Python
 <class 'int'>
-
-2.3.	Nommage des Variables
-Les noms des variables subissent à des règles, ils peuvent être constitués de : 
-●	Lettres Minuscules : a,b,c,...,z.
+```
+## 2.3. Nommage des Variables
+Les noms des variables subissent à des règles, ils peuvent être constitués de :
+* Lettres Minuscules : `a,b,c,...,z`.
 Exemples :
 nom="Python"
 age=32
