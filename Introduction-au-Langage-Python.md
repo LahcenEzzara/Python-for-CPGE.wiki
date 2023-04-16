@@ -1,70 +1,99 @@
 # 1. Notion de Programme Informatique
 **Un programme informatique** est un ensemble d'instructions et d’opérations destinées à être exécutées par un ordinateur.
-<br><br>
-
+***
 # 2. Les Variables
 ## 2.1. Notion de Variable
 **Une variable** est une zone de la mémoire dans laquelle une valeur est stockée.
-Pour nous (programmeurs) : cette variable est définie par un nom.
-Pour l'ordinateur il s'agit en fait d'une adresse.
-Une variable se caractérise par :
-Un Nom ;
-Un Type ;
-Une valeur.
 
+Pour nous (programmeurs) : cette variable est définie par un nom.
+
+Pour l'ordinateur il s'agit en fait d'une adresse.
+
+Une variable se caractérise par :
+* Un Nom ;
+* Un Type ;
+* Une valeur.
 
 **La déclaration d’une variable** : c'est indiquer à l’ordinateur qu'il doit réserver un emplacement mémoire pour que le programmeur puisse y stocker une donnée.
+
 Exemple en langage C :
-`int n;`
+```C
+int n;
+```
 
 **L’initialisation d’une variable** : c’est donner la valeur de la variable au moment de sa déclaration.
-Exemple en langage C :
-``int n=2;``
 
-L'affectation : c’est attribuer à une variable une valeur au cours de l'exécution du programme à l'aide de l'opérateur d'affectation = (Reçoit).
 Exemple en langage C :
+
+```C
+int n=2;
+```
+
+**L'affectation** : c’est attribuer à une variable une valeur au cours de l'exécution du programme à l'aide de l'opérateur d'affectation `=` (Reçoit).
+
+Exemple en langage C :
+```C
 int n=2;
 n=4;
-
+```
 On peut distinguer deux types d’affectation : 
-●	Affectation Simple.
-Exemple : var = 4
-●	Affectation Parallèle.
-Exemple : a, b = 1, 5
-Dans cet exemple a reçoit 1 et b reçoit 5.
+* Affectation Simple.
 
-En Python, la déclaration et l’initialisation d'une variable se font en même temps.
+Exemple :
+```python
+var = 4
+```
+* Affectation Parallèle.
+
+Exemple :
+```python
+a, b = 1, 5
+```
+Dans cet exemple `a` reçoit 1 et `b` reçoit 5.
+
+En Python, la **déclaration **et l’**initialisation** d'une variable se font **en même temps**.
+
 Exemples :
+```python
 n=2
 Age=32
+```
+## 2.2. Types des Variables
+**Le type d'une variable** correspond à sa nature.
 
-2.2.	Types des Variables
-Le type d'une variable correspond à sa nature.
+On rencontre généralement quatre types principaux :
 
-On rencontre généralement quatre types principaux : 
-Les Entiers symbolisés en Python par int (integers).
+* Les **Entiers **symbolisés en Python par `int`(integers).
+
 Exemples :
+```python
 a=4
 b=-7
 c=0
+```
+* Les **Réels **symbolisés en Python par `float` (floating point numbers).
 
-Les Réels symbolisés en Python par float (floating point numbers).
 Exemples :
+```python
 d=12.5
 e=pi
 f=2.0
+```
+* Les **Chaînes de Caractères** symbolisées par `str` (strings).
 
-Les Chaînes de Caractères symbolisées par str (strings).
 Exemples :
+```python
 cours=’Python’
 information=”Python c’est un langage de programmation”
 lettre=’p’
+```
+Les **Booléens **symbolisés en Python par `bool` (Booleans).
 
-Les Booléens symbolisés en Python par bool (Booleans).
 Exemples :
+```python
 compris=True
 compris=False
-
+```
 On peut savoir le type d’une variable en utilisant l’instruction type(), par exemple :
 n=2
 type(n)
@@ -178,3 +207,4 @@ Le Reste de la Division Entière « % » :
 1
 
 Résumé :
+
