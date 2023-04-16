@@ -109,7 +109,7 @@ Python est un langage au **typage dynamique**.
 
 Cad vous n'avez pas besoin de **déclarer** le type d'une variable avant de l'utiliser. Le type de variable est **déterminé automatiquement** à l'exécution en fonction de la valeur que vous lui attribuez.
 
-Exemples :
+Exemple 1 :
 ```Python
 Nom='Python'
 type(Nom)
@@ -118,6 +118,7 @@ Output :
 ```Python
 <class 'str'>
 ```
+Exemple 2 :
 ```Python
 age=32
 type(age)
@@ -128,25 +129,29 @@ Output :
 ```
 ## 2.3. Nommage des Variables
 Les noms des variables subissent à des règles, ils peuvent être constitués de :
-* Lettres Minuscules : `a,b,c,...,z`.
+* **Lettres Minuscules** : `a,b,c,...,z`.
 Exemples :
+```
 nom="Python"
 age=32
 happy=True
+```
 
-●	Lettres Majuscules : A, B,C,...,Z.
+* **Lettres Majuscules** : `A,B,C,...,Z`.
 Exemples :
+```Python
 Nom="Python"
 AgE=32
 HAPPY=True
-
-●	Nombres : 0, 1, ...,9.
+```
+* **Nombres** : `0,1,...,9`.
 Exemples :
+```Python
 Nom1="Python"
 AgE23=32
 HA09PPY=True
-
-●	Caractère souligné : _.
+```
+* **Caractère souligné** : _.
 Exemples :
 Le_nom="Python"
 mon_Age=32
