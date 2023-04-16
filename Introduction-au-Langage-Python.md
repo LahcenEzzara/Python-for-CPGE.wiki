@@ -285,3 +285,102 @@ Output
 |   **  |   Puissance| 3 ** 2 |
 |  //   |   Division Entière| 13 // 2 |
 |   %   |Reste de la Division Entière| 13 % 2 |
+
+## 3.3. Les Commentaires
+Les **commentaires** sont des portions du code que l’ordinateur n'exécute pas.
+
+Les commentaires sont le plus souvent utilisés pour **expliquer** le code.
+
+En Python, on insère un commentaire avec le caractère `#` (un dièse).
+
+Exemples :
+```Python
+var='Python' # Le nom
+Age=32
+a=1991 # Année de naissance
+age=2023-a
+```
+Si on désire insérer des commentaires sur plusieurs lignes on utilise trois guillemets `'''` ou `"""`.
+
+Exemple :
+```Python
+"""
+Ce programme informatique sert à : 
+1. Stocker deux valeurs dans deux variables
+2. Calculer la somme de ces deux variables et la stocker dans une nouvelle variable
+"""
+a = 2
+b = 6
+Somme = a + b
+```
+***
+# 4. Gestion d’entrée/sortie
+## 4.1. L’Instruction d’Écriture
+La fonction `print` nous permet d’**afficher sur l'écran** les valeurs qu’on lui **met entre parenthèses**.
+
+Exemple:
+```Python
+print('Hello World!')
+```
+Output :
+```Python
+Hello World!
+```
+On peut afficher **plusieurs valeurs** :
+
+Exemple :
+```Python
+nom='Python'
+age=32
+print('Je suis',nom,"j'ai",age,'ans!')
+```
+Output :
+```Python
+Je suis Python j'ai 32 ans!
+```
+**Écriture formatée f-strings**
+
+Programme **Version 1** :
+```Python
+nom='Python'
+age=32
+print('Je suis',nom,"j'ai",age,'ans!')
+```
+**Version f-strings :**
+```Python
+nom='Python'
+age=32
+print(f"Je suis {nom} j'ai {age} ans!")
+```
+## 4.2. L’Instruction de Lecture
+La fonction `input()` nous permet de saisir des données au programme à l’aide du clavier.
+
+Exemple:
+```Python
+age = input()
+```
+
+**Remarque :**
+
+La fonction **input()** renvoie **toujours une chaîne de caractères**.
+
+Alors si on veut avoir un autre **type**, on doit **convertir** les données saisies vers le type voulu.
+```Python
+age=int(input())
+print(type(age))
+```
+Output :
+```Python
+32
+<class 'int'>
+```
+On peut afficher un message d’information avec la fonction `input()`
+
+Exemple :
+```Python
+nom=input('Saisissez votre nom SVP!:')
+```
+Output :
+```Python
+Saisissez votre nom SVP!:
+```
