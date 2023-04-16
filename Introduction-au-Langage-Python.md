@@ -278,5 +278,5 @@ Output
 
 | Symbole | Opération | Exemple |
 | ------------- | ------------- | ------------- |
-| + |Addition|2 + 12|
-| - | Content Cell  | Content Cell  |
+| + | Addition | 2 + 12 |
+| - | Soustraction | 1.5 - 7 |
