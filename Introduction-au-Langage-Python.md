@@ -103,7 +103,7 @@ Output :
 ```Python
 <class 'int'>
 ```
-Cad `n` est une variable de type entier ( `int` ).
+Cad `n` est une variable de type entier (`int`).
 
 Python est un langage au **typage dynamique**.
 
@@ -130,6 +130,7 @@ Output :
 ## 2.3. Nommage des Variables
 Les noms des variables subissent à des règles, ils peuvent être constitués de :
 * **Lettres Minuscules** : `a,b,c,...,z`.
+
 Exemples :
 ```
 nom="Python"
@@ -138,6 +139,7 @@ happy=True
 ```
 
 * **Lettres Majuscules** : `A,B,C,...,Z`.
+
 Exemples :
 ```Python
 Nom="Python"
@@ -145,85 +147,131 @@ AgE=32
 HAPPY=True
 ```
 * **Nombres** : `0,1,...,9`.
+
 Exemples :
 ```Python
 Nom1="Python"
 AgE23=32
 HA09PPY=True
 ```
-* **Caractère souligné** : _.
+* **Caractère souligné** : `_`.
+
 Exemples :
+```Python
 Le_nom="Python"
 mon_Age=32
 I_am_happy=True
+```
+**Remarques :**
 
-Remarques : 
-●	Il n'est pas recommandé de le faire débuter par le caractère _.
+* Il n'est pas recommandé de le faire **débuter** par le caractère `_`.
+
 Exemples :
+```Python
 _nom="Python"
 _Age=32
 _happy=True
+```
 
-●	Il est interdit d’utiliser d'espace dans un nom de variable.
+* Il est **interdit** d’utiliser d'espace dans un nom de variable.
+
+Exemples :
+```Python
 Le nom="Python"
 mon Age=32
 I am happy=True
+```
 
-●	Il faut éviter d'utiliser un mot réservé par Python comme nom de variable (print, range, for, from,..).
+* Il faut **éviter** d'utiliser un mot réservé par Python comme nom de variable (`print`, `range`, `for`, `from`,..).
+
 Exemple :
+```Python
 from="Morocco"
+```
 
-●	Python est sensible à la casse cad les variables Python , PYTHON , python , pyThon sont différentes.
+* Python est **sensible à la casse** cad les variables `Python` , `PYTHON` , `python` , `pyThon` sont `différentes`.
+***
+# 3. Les Opérateurs
+## 3.1. Notion d’Opérateur
+Les **Opérateurs** sont des symboles qui permettent de manipuler des variables, c'est-à-dire effectuer des opérations, les évaluer,...
 
-3.	Les Opérateurs
-3.1.	Notion d’Opérateur
-Les opérateurs sont des symboles qui permettent de manipuler des variables, c'est-à-dire effectuer des opérations, les évaluer, ...
+Exemples : `+,-,>,...`
+
+Une **expression** : c'est une combinaison de variables, d'opérateurs, en suivant les règles de priorité du langage de programmation pour produire une nouvelle valeur.
+
 Exemples :
-+,-,>,...
-
-Une expression : c'est une combinaison de variables, d'opérateurs, en suivant les règles de priorité du langage de programmation pour produire une nouvelle valeur.
-Exemples :
+```Python
 n=5
 somme=12+7+n
 expression=6>4
-
-3.2.	Opérations Arithmétiques sur Les Nombres
+```
+## 3.2. Opérations Arithmétiques sur Les Nombres
 Ces opérateurs renvoient un nombre.
 
-L’Addition « + » :
->>> Somme=3+6
->>> Somme
+* L’**Addition** `+` :
+```Python
+Somme=3+6
+Somme
+```
+Output :
+```Python
 9
+```
 
-La Soustraction « - » :
->>> age=2023-1991
->>> age
+* La **Soustraction** `-` :
+```Python
+age=2023-1991
+age
+```
+Output :
+```Python
 32
-
-La Multiplication « * » :
->>> duree=2*60
->>> duree
+```
+* La **Multiplication** `*` :
+```Python
+duree=2*60
+duree
+```
+Output :
+```Python
 120
+```
 
-La Division Réelle « / » :
->>> nombre=5/2
->>> nombre
+* La **Division Réelle** `/` :
+```Python
+nombre=5/2
+nombre
+```
+Output :
+```Python
 2.5
-
-La Puissance « ** » :
->>> p=3**2
->>> p
+```
+* La **Puissance** `**` :
+```Python
+p=3**2
+p
+```
+Output :
+```Python
 9
-
-La Division Entière « // » :
->>> Quotient=5//2
->>> Quotient
+```
+* La **Division Entière** `//` :
+```Python
+Quotient=5//2
+Quotient
+```
+Output :
+```Python
 2
+```
 
-Le Reste de la Division Entière « % » :
->>> reste=5%2
->>> reste
+* Le **Reste de la Division Entière** `%` :
+```Python
+reste=5%2
+reste
+```
+Output
+```Python
 1
-
-Résumé :
-
+```
+**Résumé :**
