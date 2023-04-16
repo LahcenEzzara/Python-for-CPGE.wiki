@@ -132,7 +132,7 @@ Les noms des variables subissent à des règles, ils peuvent être constitués d
 * **Lettres Minuscules** : `a,b,c,...,z`.
 
 Exemples :
-```
+```Python
 nom="Python"
 age=32
 happy=True
