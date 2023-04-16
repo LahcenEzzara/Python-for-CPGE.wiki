@@ -279,4 +279,9 @@ Output
 |Symbole| Opération | Exemple |
 |:---:| :---: | :---: |
 |   +   |   Addition    | 2 + 12 |
+|   -   |   Soustraction| 1.5 - 7 |
+|   *   |   Multiplication| 5 * 3 |
+|   /   |   Division Réelle| 13 / 2 |
+|   **  |   Puissance| 3 ** 2 |
+|  //   |   Division Entière| 13 // 2 |
 |   %   |Reste de la Division Entière| 13 % 2 |
