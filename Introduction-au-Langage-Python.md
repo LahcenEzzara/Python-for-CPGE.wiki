@@ -83,9 +83,9 @@ f=2.0
 
 Exemples :
 ```Python
-cours=’Python’
-information=”Python #c’est un langage de programmation”
-lettre=’p’
+cours='Python'
+information=''Python est un langage de programmation''
+lettre='p'
 ```
 Les **Booléens** symbolisés en Python par `bool` (Booleans).
 
