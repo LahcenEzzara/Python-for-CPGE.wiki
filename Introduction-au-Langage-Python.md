@@ -275,3 +275,8 @@ Output
 1
 ```
 **Résumé :**
+
+| Symbole | Opération | Exemple |
+| ------------- | ------------- | ------------- |
+| + |Addition|2 + 12|
+| - | Content Cell  | Content Cell  |
