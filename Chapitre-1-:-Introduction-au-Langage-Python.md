@@ -1,9 +1,9 @@
 # 1. Notion de Programme Informatique
-Un programme informatique est un ensemble d'instructions et d’opérations destinées à être exécutées par un ordinateur.
+**Un programme informatique** est un ensemble d'instructions et d’opérations destinées à être exécutées par un ordinateur.
 
 # 2. Les Variables
 ## 2.1. Notion de Variable
-Une variable est une zone de la mémoire dans laquelle une valeur est stockée.
+**Une variable** est une zone de la mémoire dans laquelle une valeur est stockée.
 Pour nous (programmeurs) : cette variable est définie par un nom.
 Pour l'ordinateur il s'agit en fait d'une adresse.
 Une variable se caractérise par :
@@ -12,13 +12,13 @@ Un Type ;
 Une valeur.
 
 
-La déclaration d’une variable : c'est indiquer à l’ordinateur qu'il doit réserver un emplacement mémoire pour que le programmeur puisse y stocker une donnée.
+**La déclaration d’une variable** : c'est indiquer à l’ordinateur qu'il doit réserver un emplacement mémoire pour que le programmeur puisse y stocker une donnée.
 Exemple en langage C :
 `int n;`
 
-L’initialisation d’une variable : c’est donner la valeur de la variable au moment de sa déclaration.
+**L’initialisation d’une variable** : c’est donner la valeur de la variable au moment de sa déclaration.
 Exemple en langage C :
-`int n=2;`
+``int n=2;``
 
 L'affectation : c’est attribuer à une variable une valeur au cours de l'exécution du programme à l'aide de l'opérateur d'affectation = (Reçoit).
 Exemple en langage C :
