@@ -51,7 +51,7 @@ a, b = 1, 5
 ```
 Dans cet exemple `a` reçoit 1 et `b` reçoit 5.
 
-En Python, la **déclaration **et l’**initialisation** d'une variable se font **en même temps**.
+En Python, la **déclaration ** et l’**initialisation** d'une variable se font **en même temps**.
 
 Exemples :
 ```python
@@ -63,7 +63,7 @@ Age=32
 
 On rencontre généralement quatre types principaux :
 
-* Les **Entiers **symbolisés en Python par `int`(integers).
+* Les **Entiers ** symbolisés en Python par `int`(integers).
 
 Exemples :
 ```python
@@ -71,7 +71,7 @@ a=4
 b=-7
 c=0
 ```
-* Les **Réels **symbolisés en Python par `float` (floating point numbers).
+* Les **Réels ** symbolisés en Python par `float` (floating point numbers).
 
 Exemples :
 ```python
@@ -87,7 +87,7 @@ cours=’Python’
 information=”Python c’est un langage de programmation”
 lettre=’p’
 ```
-Les **Booléens **symbolisés en Python par `bool` (Booleans).
+Les **Booléens ** symbolisés en Python par `bool` (Booleans).
 
 Exemples :
 ```python
