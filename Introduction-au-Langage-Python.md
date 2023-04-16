@@ -94,11 +94,15 @@ Exemples :
 compris=True
 compris=False
 ```
-On peut savoir le type d’une variable en utilisant l’instruction type(), par exemple :
+On peut savoir le **type** d’une variable en utilisant l’instruction `type()` , par exemple :
+```Python
 n=2
 type(n)
-Résultat :
+```
+Output :
+```Python
 <class 'int'>
+```
 Cad n est une variable de type entier (int).
 
 Python est un langage au typage dynamique.
