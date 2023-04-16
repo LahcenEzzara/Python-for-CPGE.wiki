@@ -276,7 +276,7 @@ Output
 ```
 **Résumé :**
 
-| Symbole | Opération | Exemple |
-| ------------- | ------------- | ------------- |
-| + | Addition | 2 + 12 |
-| - | Soustraction | 1.5 - 7 |
+|Symbole| Opération | Exemple |
+|-------| ------------- | ------------- |
+|   +   |   Addition    | 2 + 12 |
+|   %   |Reste de la Division Entière| 13 % 2 |
