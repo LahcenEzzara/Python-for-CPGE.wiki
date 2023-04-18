@@ -69,3 +69,6 @@ Output :
 True
 ```
 Résumé :
+|Symbole|Opération|Exemple|
+|:---:| :---: | :---: |
+|   +   |   Addition    | 2 + 12 |
