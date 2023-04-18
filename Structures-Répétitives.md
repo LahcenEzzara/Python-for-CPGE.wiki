@@ -245,7 +245,7 @@ Table de multiplication de 10 :
 10 x 9 = 90
 10 x 10 = 100
 ```
-Remarques :
+Remarque :
 |Affectation|Équivalent|
 |:---:| :---: |
 |i += 1|i=i+1|
@@ -255,4 +255,4 @@ Remarques :
 |i //= 1|i=i//1|
 |i %= 1|i=i%1|
 |i **= 1|i=i**1|
-|ect1|ect|
+|ect|ect|
