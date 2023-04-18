@@ -77,3 +77,43 @@ Résumé :
 |>=|Supérieur ou égal|8 >= 8|
 |==|Egal|5 == 7|
 |!=|Différent|6 ! = 1|
+###
+# 2. Opérateurs Logiques
+Ces opérateurs ne peuvent s’appliquer que sur les **booléens**.
+
+Ces opérateurs renvoient une valeur **booléenne** (True ou False).
+
+* **Disjonction** `or` :
+
+Exemple :
+
+```Python
+a=1==2
+b=5>2
+print(a or b)
+```
+Output :
+```Python
+True
+```
+* **Conjonction** `and` :
+
+Exemple :
+```Python
+print(3>6 and 1==1)
+```
+Output :
+```Python
+False
+```
+* **Négation** `not` :
+
+Exemple :
+```Python
+print(not 1>6)
+```
+Output :
+```Python
+True
+```
+Résumé :
