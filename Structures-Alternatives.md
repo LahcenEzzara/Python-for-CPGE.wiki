@@ -77,6 +77,7 @@ Résumé :
 |>=|Supérieur ou égal|8 >= 8|
 |==|Egal|5 == 7|
 |!=|Différent|6 ! = 1|
+
 ###
 
 # 2. Opérateurs Logiques
