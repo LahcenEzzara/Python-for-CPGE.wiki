@@ -71,4 +71,9 @@ True
 Résumé :
 |Symbole|Opération|Exemple|
 |:---:| :---: | :---: |
-|   +   |   Addition    | 2 + 12 |
+|<|Strictement Inférieur|4 < 8|
+|>|Strictement Supérieur|4 > 8|
+|<=|Inférieur ou égal|1 <= 0.1|
+|>=|Supérieur ou égal|8 >= 8|
+|==|Egal|5 == 7|
+|!=|Différent|6 ! = 1|
