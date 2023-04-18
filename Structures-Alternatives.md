@@ -143,3 +143,119 @@ Résumé :
 |:---:| :---: |
 |True|False|
 |False|True|
+***
+# 3. Instruction Conditionnelle
+La structure conditionnelle permet de **prendre des décisions**.
+
+## 3.1. L’Instruction if
+Syntaxe :
+
+```Python
+if Condition :
+	Bloc d’Instructions
+```
+**Condition** est une expression booléenne, cad une expression qui prend pour valeur True ou False.
+
+Si la **condition** est Vrai le bloc d’instruction s’**exécute**, sinon le bloc ne n’exécute pas.
+
+Exemple 1 :
+```Python
+age=32
+if age >= 18 :
+print("Vous êtes accepté")
+```
+Output :
+```Python
+Vous êtes accepté
+```
+Exemple 2 :
+```Python
+filiere="MP"
+if filiere=="PSI":
+print("Vous êtes un PSI")
+if filiere=="ECT":
+print("Vous êtes un ECT")
+```
+Output :
+
+Rien !
+
+## 3.2. L’Instruction if - else
+Syntaxe :
+```Python
+if Condition :
+	Bloc d’Instructions A
+else :
+	Bloc d’Instructions B
+```
+Si la condition est vrai le bloc A s’exécute et B non, sinon le bloc B s’exécute au contraire du bloc A.
+
+Exemple 1 :
+```Python
+age=20
+if age >= 18 :
+print("Majeur")
+else :
+print("Mineur")
+```
+Output :
+```Python
+Majeur
+```
+Exemple 2 :
+```Python
+age=12
+if age >= 18 :
+print("Majeur")
+else :
+print("Mineur")
+```
+Output :
+```Python
+Mineur
+```
+## 3.3. L’Instruction if - elif - else
+Syntaxe :
+```Python
+if Condition A :
+	Bloc d’Instructions A
+elif Condition B :
+	Bloc d’Instructions B
+elif Condition C :
+	Bloc d’Instructions C
+…
+else :
+	Bloc d’Instructions N
+```
+Si la condition A est Vraie le bloc A s’exécute, sinon on examine la condition B… et si aucune de ses conditions n’est Vraie le bloc N s’exécute.
+
+Exemple :
+```Python
+n=4
+if n > 0 :
+print(n,"est positif")
+elif n < 0 :
+print(n,"est négatif")
+else :
+print(n,"est neutre")
+```
+Output :
+```Python
+4 est positif
+```
+# 4. Principe d’Indentation
+Une **indentation** représente un ou plusieurs espaces au début d'une ligne de code.
+
+Il est recommandé en Python d'indenter son code avec 4 espaces (équivalent à 1 tabulation).
+
+L'indentation est **primordiale** en Python car elle sert à déterminer les blocs qui constituent votre code.
+
+Exemple :
+```Python
+age=10
+if age >= 18 :
+print("Majeur")
+else :
+print("Mineur")
+```
+Dans ce cas le bloc contenant `print("Majeur")` est indenté, pour le séparer du bloc principal, car il ne s’exécute que si la condition `age>=18` est Vraie (True).
