@@ -5,42 +5,66 @@ Ces opérateurs peuvent s’appliquer sur les `nombres`, les `chaînes de caract
 
 Ces opérateurs renvoient une valeur **booléenne** (True ou False).
 
-* Strictement Inférieur `<`
+* **Strictement Inférieur** `<` :
+
 Exemple :
+
+```Python
 a=23 < 55
 print(a)
+```
 Output :
+```Python
 True
+```
+* **Strictement Supérieur** `>` :
 
-Strictement Supérieur ‘>’
 Exemple :
+```Python
 B=7>12
 print(B)
+```
 output :
+```Python
 False
-
-Inférieur ou égal ‘<=’
+```
+* **Inférieur ou égal** `<=` :
 Exemple :
+```Python
 print(3<=3)
+```
 Output :
+```Python
 True
+```
+* **Supérieur ou égal** >= :
 
-Supérieur ou égal ‘>=’
 Exemple :
+```Python
 print(4>=7)
+```
 Output :
+```Python
 False
+```
+* **Egal** `==` :
 
-Egal ‘==’
 Exemple :
-print(‘p’==’p’)
+```Python
+print('p'=='p')
+```
 Output :
+```Python
 True
+```
+* **Différent** `!=` :
 
-Différent ‘ !=’
 Exemple :
+```Python
 print(3!=3.0)
+```
 Output :
+```Python
 True
-
+```
 Résumé :
