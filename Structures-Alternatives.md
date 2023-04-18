@@ -152,7 +152,7 @@ Syntaxe :
 
 ```Python
 if Condition :
-	Bloc d’Instructions
+    Bloc d’Instructions
 ```
 **Condition** est une expression booléenne, cad une expression qui prend pour valeur True ou False.
 
@@ -162,7 +162,7 @@ Exemple 1 :
 ```Python
 age=32
 if age >= 18 :
-print("Vous êtes accepté")
+    print("Vous êtes accepté")
 ```
 Output :
 ```Python
@@ -172,9 +172,9 @@ Exemple 2 :
 ```Python
 filiere="MP"
 if filiere=="PSI":
-print("Vous êtes un PSI")
+    print("Vous êtes un PSI")
 if filiere=="ECT":
-print("Vous êtes un ECT")
+    print("Vous êtes un ECT")
 ```
 Output :
 
@@ -194,9 +194,9 @@ Exemple 1 :
 ```Python
 age=20
 if age >= 18 :
-print("Majeur")
+    print("Majeur")
 else :
-print("Mineur")
+    print("Mineur")
 ```
 Output :
 ```Python
@@ -206,9 +206,9 @@ Exemple 2 :
 ```Python
 age=12
 if age >= 18 :
-print("Majeur")
+    print("Majeur")
 else :
-print("Mineur")
+    print("Mineur")
 ```
 Output :
 ```Python
@@ -233,11 +233,11 @@ Exemple :
 ```Python
 n=4
 if n > 0 :
-print(n,"est positif")
+    print(n,"est positif")
 elif n < 0 :
-print(n,"est négatif")
+    print(n,"est négatif")
 else :
-print(n,"est neutre")
+    print(n,"est neutre")
 ```
 Output :
 ```Python
@@ -254,8 +254,8 @@ Exemple :
 ```Python
 age=10
 if age >= 18 :
-print("Majeur")
+    print("Majeur")
 else :
-print("Mineur")
+    print("Mineur")
 ```
 Dans ce cas le bloc contenant `print("Majeur")` est indenté, pour le séparer du bloc principal, car il ne s’exécute que si la condition `age>=18` est Vraie (True).
