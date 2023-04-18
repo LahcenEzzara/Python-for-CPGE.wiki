@@ -117,3 +117,7 @@ Output :
 True
 ```
 Résumé :
+|Symbole|Opération|Exemple|
+|:---:| :---: | :---: |
+|or|Disjonction|A or B|
+|and|Conjonction|A and B|
