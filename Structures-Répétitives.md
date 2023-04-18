@@ -6,9 +6,9 @@ Syntaxe :
 while Condition :
     Bloc d'Instructions
 ```
-Tant que la Condition est vraie le bloc d'instructions s'exécute.
+Tant que la **Condition** est vraie le bloc d'instructions s'exécute.
 
-La boucle se répète jusqu'à ce que la Condition soit fausse.
+La boucle se **répète** jusqu'à ce que la Condition soit fausse.
 
 Exemple :
 ```Python
@@ -37,9 +37,9 @@ Syntaxe :
 for élément in séquence :
     Bloc d'Instructions
 ```
-La séquence est parcourue élément par élément, par élément.
+La séquence est **parcourue** élément par élément, par élément.
 
-On utilise la boucle for lorsqu’on connaît le nombre d'itérations.
+On utilise la boucle for lorsqu'on connaît le nombre d'itérations.
 
 Exemple :
 ```Python
