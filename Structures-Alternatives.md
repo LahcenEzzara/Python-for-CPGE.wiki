@@ -29,6 +29,7 @@ output :
 False
 ```
 * **Inférieur ou égal** `<=` :
+
 Exemple :
 ```Python
 print(3<=3)
