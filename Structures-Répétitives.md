@@ -4,7 +4,7 @@ Une **structure répétitive** ou **boucle** permet de répéter une portion de 
 Syntaxe :
 ```Python
 while Condition :
-    Bloc d’Instructions
+    Bloc d'Instructions
 ```
 Tant que la Condition est vraie le bloc d'instructions s'exécute.
 
