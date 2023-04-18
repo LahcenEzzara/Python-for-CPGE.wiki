@@ -121,6 +121,7 @@ Résumé :
 |:---:| :---: | :---: |
 |or|Disjonction|A or B|
 |and|Conjonction|A and B|
+
 **Table de vérité de `or`** :
 |A|B|A or B|
 |:---:| :---: | :---: |
@@ -128,6 +129,7 @@ Résumé :
 |True|False|True|
 |False|True|True|
 |False|False|False|
+
 **Table de vérité de `and`** :
 |A|B|A and B|
 |:---:| :---: | :---: |
@@ -135,6 +137,7 @@ Résumé :
 |True|False|False|
 |False|True|False|
 |False|False|False|
+
 **Table de vérité de `not`** :
 |A|not A|
 |:---:| :---: |
