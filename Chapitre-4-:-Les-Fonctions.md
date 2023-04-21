@@ -27,8 +27,8 @@ Output :
 6
 ```
 Remarques :
-Les fonctions se nomment exactement comme une variable.
-Les paramètres seront fournis lors d'un appel à la fonction.
+* Les fonctions se nomment exac tement comme une variable.
+* Les paramètres seront fournis lors d'un appel à la fonction.
 
 Exemple ,Fonction Sans Paramètres, :
 ```Python
