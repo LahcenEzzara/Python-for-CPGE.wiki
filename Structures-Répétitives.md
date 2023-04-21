@@ -255,4 +255,4 @@ Remarque :
 |i //= 1|i=i//1|
 |i %= 1|i=i%1|
 |i **= 1|i=i**1|
-|ect|ect|
+|ect...|ect...|
