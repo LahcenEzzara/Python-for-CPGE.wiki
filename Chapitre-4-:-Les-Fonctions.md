@@ -74,35 +74,40 @@ Remarque :
 * On appel une fonction qui ne renvoie de valeur Procédure.
 
 Exemple :
+```Python
 def carre(n) :
     return n**2
     return 2
-
-Appel d’une Fonction dans un Programme
+```
+***
+# 3. Appel d’une Fonction dans un Programme
 
 L’appel d’une fonction, c’est l’utiliser ce qui permet d’exécute ce qui est à son intérieur.
+
 On peut appeler une fonction dans le programme principal tant de fois qu’on souhaite le faire.
 
 Exemple :
+```Python
 def Double(n) :
     return n*2
-
-Appel à la fonction Double :
-
+```
+Appel à la fonction `Double` :
+```Python
 x=Double(10)
 print("Le double de 10 est :",x)
-
+```
 Output :
-
+```Python
 Le double de 10 est : 20
-
-Appel d’une Fonction dans une Autre Fonction
-
+```
+***
+# 4. Appel d’une Fonction dans une Autre Fonction
 Une fonction peut appeler une autre fonction, cette dernière peut appeler une autre fonction et ainsi de suite (et autant de fois qu'on le veut).
 
 Exemple :
 
 Le produit de deux entiers :
+```Python
 def somme(n,m):
     return n+m
 
@@ -111,20 +116,23 @@ def produit(n,m):
     for i in range(m):
         p=somme(p,n)
     return p
-
-La fonction somme renvoie la somme de deux entiers et la fonction produit utilise la fonction somme pour qu’en fin faire envoyer le produit de deux entiers (en basant sur des sommes).
+```
+La fonction `somme` renvoie la somme de deux entiers et la fonction `produit` utilise la fonction `somme` pour qu’en fin faire envoyer le produit de deux entiers (en basant sur des sommes).
 
 Exemple d’exécution :
+```Python
 print(produit(3,7))
-
+```
 output :
+```Python
 21
-
-Variables Locales/Globales
-
-Une variable est dite locale lorsqu'elle est créée dans une fonction. Elle n'existera et ne sera visible que lors de l'exécution de cette fonction.
+```
+***
+# 5. Variables Locales/Globales
+Une variable est dite **locale** lorsqu'elle est créée dans une fonction. Elle n'existera et ne sera visible que lors de l'exécution de cette fonction.
 
 Exemple :
+```Python
 def factorielle(n) :  # La fonction factorielle permet de calculer le factoriel d'un entier
     if n==0 :
         return 1
@@ -132,41 +140,45 @@ def factorielle(n) :  # La fonction factorielle permet de calculer le factoriel 
     for i in range(1,n+1) :
         f*=i
     return f
+```
+Dans ce cas les variables `f` et `i` sont des variables locales.
 
-Dans ce cas les variables f et i sont des variables locales.
-
-Une variable est dite globale lorsqu'elle est créée dans le programme principal. Elle sera visible partout dans le programme.
+Une variable est dite **globale** lorsqu'elle est créée dans le programme principal. Elle sera visible partout dans le programme.
 
 Exemple :
+```Python
 date_naissance = 1991
 
 def age(date) :
     return 2023 – date
-
-date_naissance est une variable globale, elle est visible partout, en particulier par la fonction age.
+```
+`date_naissance` est une variable **globale**, elle est visible partout, en particulier par la fonction `age`.
 
 Remarque :
-On ne peut pas modifier la valeur d’une variable globale directement à l’intérieur d’une fonction.
-Exemple :
 
- n=3
+On ne peut pas modifier la valeur d’une variable globale directement à l’intérieur d’une fonction.
+
+Exemple :
+```Python
+n=3
 def modifier() :
     n=0
     return n
 
 print(modifier())
 print(n)
-
+```
 Output :
+```Python
 0
 3
+```
+On remarque que la fonction `modifier` renvoie la valeur `0` (valeur de n), mais print(n) affiche `3` ce qui veux dire que la valeur de la variable globale `n` n’est pas modifiée par cette fonction mais `n` qui est à l’intérieur de la fonction est une nouvelle variable locale à la fonction.
 
-On remarque que la fonction modifier renvoie la valeur 0 (valeur de n), mais print(n) affiche 3 ce qui veux dire que la valeur de ma variable globale n n’est pas modifiée par cette fonction mais n qui est à l’intérieur de la fonction est une nouvelle variable locale à la fonction.
-
-Afin de modifier la valeur de n (globale), on utilise l’instruction global.
+Afin de modifier la valeur de `n` (globale), on utilise l’instruction `global`.
 
 Exemple :
-
+```Python
 n=3
 def modifier() :
     global n
@@ -175,23 +187,21 @@ def modifier() :
 
 print(modifier())
 print(n)
-
+```
 Output :
-
+```Python
 0
 0
-
-Dans ce cas nous avons pu modifier la valeur de la variable global n.
-
-
-
-Fonctions Récursives
-Une fonction récursive est une fonction qui s'appelle elle-même.
+```
+Dans ce cas nous avons pu modifier la valeur de la variable global `n`.
+***
+# 6. Fonctions Récursives
+Une fonction **récursive** est une fonction qui s'appelle elle-même.
 
 Exemple :
 
 Version Itérative :
-
+```Python
 def factorielle(n) :
     if n==0 :
         return 1
@@ -199,10 +209,11 @@ def factorielle(n) :
     for i in range(1,n+1) :
         f*=i
     return f
-
+```
 Version Récursive :
-
+```Python
 def rec_factorielle(n) :
     if n==0 or n==1 :
         return 1
     return n*rec_factorielle(n-1)
+```
