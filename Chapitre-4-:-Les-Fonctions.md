@@ -1,24 +1,31 @@
-Notion de Fonction
+# 1. Notion de Fonction
 
-Une fonction est un bloc (un ensemble) d’instructions créées pour effectuer une tâche précise.
-On peut exécuter une fonction autant de fois qu’on le souhaite en « l’appelant » avec son nom. L’appel d’une fonction conduit à l’exécution des instructions qu’elle contient.
+Une **fonction** est un bloc (un ensemble) d'instructions créées pour effectuer une tâche précise.
+On peut exécuter une fonction autant de fois qu'on le souhaite en **l’appelant** avec son **nom**.
+
+L'**appel** d'une fonction conduit à l’**exécution** des instructions qu’elle **contient**.
 
 Syntaxe :
+```Python
 def nom_de_la_fonction (parametre1 , parametre2 , ... , parametreN ) :
     Bloc d'Instructions
-
+```
 Exemple :
+
 Une fonction pour le calcul du double d’un nombre :
+```Python
 def double(n):
     m=n*2
     print(m)
-
+```
 Exemple d’Exécution :
+```Python
 double(3)
-
+```
 Output :
+```Python
 6
-
+```
 Remarques :
 Les fonctions se nomment exactement comme une variable.
 Les paramètres seront fournis lors d'un appel à la fonction.
