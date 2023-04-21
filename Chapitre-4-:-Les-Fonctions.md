@@ -31,42 +31,47 @@ Les fonctions se nomment exactement comme une variable.
 Les paramètres seront fournis lors d'un appel à la fonction.
 
 Exemple ,Fonction Sans Paramètres, :
+```Python
 def Hello():
     print("Hello World!")
-
+```
 Exemple d’exécution :
+```Python
 Hello()
-
+```
 Output :
+```Python
 Hello World!
-
-L’Instruction return
-
-En programmation, nous voudrons souvent récupérer le résultat d’une fonction afin de l’utiliser dans le reste de notre programme. Pour cela, il va falloir qu’on demande à notre fonction de retourner (renvoyer) le résultat de ses opérations. Nous pouvons faire cela en Python grâce à l’instruction return.
+```
+***
+# 2. L’Instruction `return`
+En programmation, nous voudrons souvent récupérer le résultat d’une fonction afin de l’utiliser dans le reste de notre programme. Pour cela, il va falloir qu’on demande à notre fonction de **retourner** (**renvoyer**) le résultat de ses opérations. Nous pouvons faire cela en Python grâce à l’instruction `return`.
 
 Exemple :
-Une fonction qui renvoie le carrée un entier.
 
+Une fonction qui renvoie le carrée un entier.
+```Python
 def carre(n) :
     c=n**2
     return c
-Dans ce cas la fonction carre renvoie le carré du nombre dont on a passé en paramètre n .
+```
+Dans ce cas la fonction `carre` renvoie le carré du nombre dont on a passé en paramètre `n`.
+
 Alors pour utiliser la valeur renvoyée par cette fonction on doit l’assigner à une variable.
 
 Exemple d’exécution :
+```Python
 a=carre(3)
 print(a)
-
+```
 Output :
+```Python
 9
-
-
-
-
+```
 Remarque :
-L’instruction return va terminer l’exécution d’une fonction, c’est pourquoi on place généralement cette instruction en fin de fonction puisque le code qui suit return dans une fonction ne sera jamais lu ni exécuté.
 
-On appel une fonction qui ne renvoie de valeur Procédure.
+* L’instruction `return` va terminer l’exécution d’une fonction, c’est pourquoi on place généralement cette instruction en fin de fonction puisque le code qui suit return dans une fonction ne sera jamais lu ni exécuté.
+* On appel une fonction qui ne renvoie de valeur Procédure.
 
 Exemple :
 def carre(n) :
