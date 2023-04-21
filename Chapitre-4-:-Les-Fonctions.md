@@ -104,7 +104,7 @@ Le double de 10 est : 20
 ```
 ***
 # 4. Appel d’une Fonction dans une Autre Fonction
-Une fonction peut appeler une autre fonction, cette dernière peut appeler une autre fonction et ainsi de suite (et autant de fois qu'on le veut).
+Une fonction peut appeler une autre fonction, cette dernière peut appeler une autre fonction et ainsi de suite ( et autant de fois qu'on le veut ).
 
 Exemple :
 
