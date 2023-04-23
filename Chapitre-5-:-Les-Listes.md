@@ -358,3 +358,250 @@ Output :
 ```Python
 La somme des elements de la liste L est : 8
 ```
+***
+# 11. Ajout d’éléments à la fin d’une Liste
+* La méthode `append()` permet d’ajouter un et un seul élément à la fin d’une liste.
+
+Syntaxe :
+```Python
+liste.append(element)
+```
+Exemple :
+```Python
+L = ['Youssef', 'Khadija', 'Soukaina', 'Ahmed']
+
+print(L)
+L.append('Mohamed')
+print(L)
+```
+Output :
+```Python
+['Youssef', 'Khadija', 'Soukaina', 'Ahmed']
+['Youssef', 'Khadija', 'Soukaina', 'Ahmed', 'Mohamed']
+```
+* La méthode `extend()` permet d'ajouter plusieurs éléments à la fin d'une liste.
+
+Syntaxe :
+```Python
+liste.extend(liste)
+```
+Exemple :
+```Python
+L = ['Youssef', 'Khadija', 'Soukaina', 'Ahmed']
+
+print(L)
+L.extend(['Mohamed','Karima','Ali'])
+print(L)
+```
+Output :
+```Python
+['Youssef', 'Khadija', 'Soukaina', 'Ahmed']
+['Youssef', 'Khadija', 'Soukaina', 'Ahmed', 'Mohamed', 'Karima', 'Ali']
+```
+***
+# 12. Insertion d’éléments dans une Liste
+La méthode `insert()` permet d’insérer un élément à une position spécifiée dans une liste, elle prend en argument : l’élément à insérer et la position ou l’insérer.
+
+Syntaxe :
+```Python
+liste.insert(indice,element)
+```
+Exemple :
+```Python
+L = ['Youssef', 'Khadija', 'Soukaina', 'Ahmed']
+
+print(L)
+L.insert(1,'Ali')
+print(L)
+```
+Output :
+```Python
+['Youssef', 'Khadija', 'Soukaina', 'Ahmed']
+['Youssef', 'Ali', 'Khadija', 'Soukaina', 'Ahmed']
+```
+***
+# 13. Suppression d’éléments d’une Liste
+## 13.1. remove()
+La méthode `remove()` permet de supprimer la première occurrence d'un élément spécifié dans une liste.
+
+Syntaxe :
+```Python
+liste.remove(element)
+```
+Exemple :
+```Python
+L = ['Youssef', 'Ali', 'Khadija', 'Soukaina', 'Ahmed']
+
+print(L)
+L.remove('Ali')
+print(L)
+```
+Output :
+```Python
+['Youssef', 'Ali', 'Khadija', 'Soukaina', 'Ahmed']
+['Youssef', 'Khadija', 'Soukaina', 'Ahmed']
+```
+***
+## 13.2. del()
+L’opérateur `del()` permet de supprimer un élément d’une liste dont on connait l’indice.
+
+Syntaxe :
+```Python
+del(liste[indice])
+```
+Exemple :
+```Python
+L = ['Youssef', 'Ali', 'Khadija', 'Soukaina', 'Ahmed']
+
+print(L)
+del(L[2])
+print(L)
+```
+Output :
+```Python
+['Youssef', 'Ali', 'Khadija', 'Soukaina', 'Ahmed']
+['Youssef', 'Ali', 'Soukaina', 'Ahmed']
+```
+***
+## 13.3. pop()
+La méthode `pop()` permet de supprimer un élément spécifié d'une liste et renvoyer cet élément.
+
+La méthode `pop()` supprime l'élément ayant l'indice spécifié dans la liste et renvoie cet élément. Si aucun indice n'est spécifié, la méthode `pop()` supprime et renvoie le dernier élément de la liste.
+
+Syntaxe :
+```
+liste.pop() # Dans ce cas le dernier élément qui sera supprimer
+liste.pop(indice)
+```
+Exemple 1 :
+```Python
+L = ['Youssef', 'Ali', 'Khadija', 'Soukaina', 'Ahmed']
+
+print(L)
+x=L.pop()
+print(L)
+print("l'élément supprimé est :",x)
+```
+Output :
+```Python
+['Youssef', 'Ali', 'Khadija', 'Soukaina', 'Ahmed']
+['Youssef', 'Ali', 'Khadija', 'Soukaina']
+l'élément supprimer est : Ahmed
+```
+Exemple 2 :
+```Python
+L = ['Youssef', 'Ali', 'Khadija', 'Soukaina', 'Ahmed']
+
+print(L)
+L.pop(2)
+print(L)
+```
+Output :
+```Python
+['Youssef', 'Ali', 'Khadija', 'Soukaina', 'Ahmed']
+['Youssef', 'Ali', 'Soukaina', 'Ahmed']
+```
+***
+## 13.4. clear()
+La méthode `clear()` permet de supprimer tous les éléments d'une liste, laissant la liste vide.
+
+Syntaxe :
+```Python
+liste.clear()
+```
+Exemple :
+```Python
+L = ['Youssef', 'Ali', 'Khadija', 'Youssef', 'Soukaina', 'Ahmed']
+
+L.clear()
+
+print(L)
+```
+Output :
+```Python
+[]
+```
+***
+# 14. Inverser une Liste
+La méthode `reverse()` permet d'inverser l'ordre des éléments d'une liste.
+
+Syntaxe :
+```Python
+liste.reverse()
+```
+Exemple :
+```Python
+L = ['Youssef', 'Ali', 'Khadija', 'Soukaina', 'Ahmed']
+
+print(L)
+L.reverse()
+print(L)
+```
+Output :
+```Python
+['Youssef', 'Ali', 'Khadija', 'Soukaina', 'Ahmed']
+['Ahmed', 'Soukaina', 'Khadija', 'Ali', 'Youssef']
+```
+***
+# 15. Tri d’une Liste
+La méthode `sort()` permet de trier une liste en place, c'est-à-dire de modifier la liste originale sans créer une nouvelle liste.
+
+Syntaxe :
+```Python
+liste.sort()
+```
+Exemple 1 :
+```Python
+L=[5,2,4,1,3]
+
+print(L)
+L.sort()
+print(L)
+```
+Output :
+```Python
+[5, 2, 4, 1, 3]
+[1, 2, 3, 4, 5]
+```
+Exemple 2 :
+```Python
+L=[5,2,4,1,3]
+
+print(L)
+L.sort(reverse=True)
+print(L)
+```
+Output :
+```Python
+[5, 2, 4, 1, 3]
+[5, 4, 3, 2, 1]
+```
+***
+# 16. Nombre d’occurrences d’un élément dans une Liste
+La méthode `count()` permet de compter le nombre d'occurrences d'un élément donné dans une liste.
+
+Syntaxe :
+```Python
+liste.count(element)
+```
+Exemple 1 :
+```Python
+L = ['Youssef', 'Ali', 'Khadija', 'Youssef', 'Soukaina', 'Ahmed']
+
+n=L.count('Youssef')
+print(n)
+```
+Output :
+```Python
+2
+```
+Exemple 2 :
+```Python
+L = ['Youssef', 'Ali', 'Khadija', 'Youssef', 'Soukaina', 'Ahmed']
+
+print(L.count('Mohamed'))
+```
+Output :
+```Python
+0
+```
