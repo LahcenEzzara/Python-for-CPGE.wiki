@@ -676,3 +676,26 @@ Output :
 [1, 3, 5]
 ```
 Résumé :
+|Instruction|Description|
+|:---|:---|
+|L1 + L2|Concaténer les deux listes L1 et L1|
+|L * n|Dupliquer la liste L n fois|
+|L.copy()|Retourner une copie de la liste L|
+|len(L)|Retourner la longueur de la liste L|
+|L.index(x)|Retourner l’indice de l’élément x dans la liste L|
+|x in L|Retourner True si x existe dans L et False sinon|
+|min(L)|Retourner la plus petite valeur des éléments de la liste L|
+|max(L)|Retourner la plus grande valeur des éléments de la liste L|
+|sum(L)|Retourner la somme des éléments de la liste L|
+|L.append(x)|Ajouter l’élément x à la fin de la liste L|
+|L.extend(M)|Ajouter les éléments de la liste M à la fin de la liste L|
+|L.insert(i,x)|Ajouter l’élément x à la position i dans la liste L|
+|L.remove(x)|Supprimer l’élément x de la liste L|
+|del(L[i])|Supprimer l’élément d’indice i de la liste L|
+|L.pop()|Supprimer et Retourner le dernier élément de la liste L|
+|L.pop(i)|Supprimer et Retourner l’élément d’indice i de la liste L|
+|L.clear()|Supprimer tous les éléments de la liste L|
+|L.reverse()|Inverser la liste L en place|
+|L.sort()|Trier la liste L en place|
+|L.count(x)|Retourner le nombre d’occurrences de l’élément x dans la liste L|
+|L[i,j,n]|Retourner une tranche de la liste L selon i, j et n|
