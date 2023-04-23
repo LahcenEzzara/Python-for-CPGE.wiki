@@ -77,3 +77,74 @@ Exemple :
 ```Python
 L = ['Youssef', 'Khadija', 'Soukaina', 'Ahmed']
 ```
+|Elément|'Youssef'|'Khadija'|'Soukaina'|'Ahmed'|
+|:---:| :---: | :---: | :---: | :---: |
+|Indice Positif|0|1|2|3|
+|Indice Négatif|-4|-3|-2|-1|
+
+L’élément `'Khadija'` est d’indice `1`, alors pour accéder à cet élément on écrit `L[1]`, et `-3` est aussi son indice alors on peur accéder au même élément `'Khadija'` avec `L[-3]`.
+
+```Python
+# Affichage de 'Khadija' :
+
+L = ['Youssef', 'Khadija', 'Soukaina', 'Ahmed']
+
+print(L[1])
+
+# ou bien :
+
+print(L[-3])
+```
+Output :
+```Python
+Khadija
+Khadija
+```
+Remarques :
+* L’un des avantages des indices négatifs est la possibilité d’accéder au dernier élément de la liste sans connaitre sa longueur ( L[-1] ).
+* Les listes sont des structures de données mutables cad on peut les modifier après leur création.
+Exemple :
+```Python
+L = ['Youssef', 'Khadija', 'Soukaina', 'Ahmed']
+
+print("L avant modification :", L)
+
+L[0] = 'Mohamed'
+
+print("L après modification :", L)
+```
+Output :
+```Python
+L avant modification : ['Youssef', 'Khadija', 'Soukaina', 'Ahmed']
+L après modification : ['Mohamed', 'Khadija', 'Soukaina', 'Ahmed']
+```
+On remarque que le premier élément de la liste L `'Youssef'` a été remplacé par `'Mohamed'`.
+***
+## 3.2. Parcours d’une liste par Indice
+```Python
+L = ['Youssef', 'Khadija', 'Soukaina', 'Ahmed']
+```
+Dans ce cas on connait que la longueur de la liste L est : 4
+```Python
+L = ['Youssef', 'Khadija', 'Soukaina', 'Ahmed']
+
+for i in range(4) :
+    print(L[i])
+```
+Output :
+```Python
+Youssef
+Khadija 
+Soukaina
+Ahmed
+```
+A chaque fois i prend une valeur de 0 à 3 alors on affiche L[i] l’élément d’indice i.
+***
+## 3.3. Parcours d’une liste par Élément
+```Python
+L = ['Youssef', 'Khadija', 'Soukaina', 'Ahmed']
+
+for x in L :
+    print(x)
+```
+Dans ce cas x prend les valeurs des éléments de L au lieu des valeurs des indices.
