@@ -20,7 +20,7 @@ Le nombre d’élément d’une liste s’appelle la **longueur** de la liste.
 Exemple :
 ```Python
 Age = [20, 19, 21, 20, 19, 20, 20, 20]
-Age est une liste de longueur : 8.
+# Age est une liste de longueur : 8.
 ```
 ***
 # 2. Création d’une Liste
