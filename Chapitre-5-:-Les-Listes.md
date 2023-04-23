@@ -82,7 +82,7 @@ L = ['Youssef', 'Khadija', 'Soukaina', 'Ahmed']
 |Indice Positif|0|1|2|3|
 |Indice Négatif|-4|-3|-2|-1|
 
-L’élément `'Khadija'` est d’indice `1`, alors pour accéder à cet élément on écrit `L[1]`, et `-3` est aussi son indice alors on peur accéder au même élément `'Khadija'` avec `L[-3]`.
+L’élément `'Khadija'` est d’indice `1`, alors pour accéder à cet élément on écrit `L[1]`, et `-3` est aussi son indice alors on peut accéder au même élément `'Khadija'` avec `L[-3]`.
 
 ```Python
 # Affichage de 'Khadija' :
