@@ -148,3 +148,213 @@ for x in L :
     print(x)
 ```
 Dans ce cas x prend les valeurs des éléments de L au lieu des valeurs des indices.
+***
+# 4. Concaténation de Listes
+La **concaténation** de deux listes en Python est le fait de combiner les éléments ces deux listes pour en former une seule.
+
+Pour concaténer deux listes en Python, on peut utiliser l'opérateur `+` ou la méthode `extend`.
+
+Exemple 1 :
+```Python
+# Concaténation de deux listes d'étudiants
+classe1 = ['Youssef', 'Khadija', 'Soukaina']
+classe2 = ['Ahmed']
+reunion= classe1 + classe2
+
+print(reunion)
+```
+Output :
+```Python
+['Youssef', 'Khadija', 'Soukaina', 'Ahmed']
+```
+Exemple 2 :
+```Python
+# Concaténation de deux listes d'étudiants
+classe1 = ['Youssef', 'Khadija', 'Soukaina']
+classe2 = ['Ahmed']
+
+classe1.extend(classe2)
+
+print(classe1)
+```
+Output :
+```Python
+['Youssef', 'Khadija', 'Soukaina', 'Ahmed']
+```
+***
+# 5. Duplication d'une Liste
+La **duplication** d’une liste est une liste qui dont les éléments sont ceux de la liste d’origine répètes un certain nombre de fois.
+
+Pour dupliquer une liste on utilise l’opérateur `*`.
+
+Exemple :
+```Python
+L = ['Youssef', 'Khadija', 'Soukaina', 'Ahmed']
+M = L*3
+print(M)
+```
+Output :
+```Python
+['Youssef', 'Khadija', 'Soukaina', 'Ahmed', 'Youssef', 'Khadija', 'Soukaina', 'Ahmed', 'Youssef', 'Khadija', 'Soukaina', 'Ahmed']
+```
+***
+# 6. Création d’une copie d’une Liste
+La méthode `copy()` permet de créer une copie d'une liste.
+
+Syntaxe :
+```Python
+nouvelle_liste = liste.copy()
+```
+Exemple :
+```Python
+L = ['Youssef', 'Khadija', 'Soukaina', 'Ahmed']
+
+M=L.copy()
+
+print("L :",L)
+print("M :",M)
+```
+Output :
+```Python
+L : ['Youssef', 'Khadija', 'Soukaina', 'Ahmed']
+M : ['Youssef', 'Khadija', 'Soukaina', 'Ahmed']
+```
+***
+# 7. Longueur d’une Liste
+La **longueur** d’une liste est son nombre d’éléments.
+
+La fonction `len()` renvoie la longueur de la liste qu’on lui passe en paramètre.
+
+Syntaxe :
+```Python
+len(liste)
+```
+Exemple :
+```Python
+L = ['Youssef', 'Khadija', 'Soukaina', 'Ahmed']
+
+longueur=len(L)
+print("La longueur de la liste L est",longueur)
+```
+Output :
+```Python
+La longueur de la liste L est 4
+```
+***
+# 8. Recherche d’indice d’un élément dans une Liste
+La méthode `index()` renvoie l’indice d’un élément dans une liste.
+
+Syntaxe :
+```Python
+liste.index(element)
+```
+Exemple :
+```Python
+L = ['Youssef', 'Khadija', 'Soukaina', 'Ahmed']
+
+print(L.index('Soukaina'))
+```
+Output :
+```Python
+2
+```
+Remarque :
+
+Si l’élément passé en paramètre de `index()`, n’existe pas dans la liste, cela engendre une erreur.
+
+Exemple :
+```Python
+L = ['Youssef', 'Khadija', 'Soukaina', 'Ahmed']
+
+print(L.index('Mohamed'))
+```
+Output :
+```Python
+ValueError: 'Mohamed' is not in list
+```
+***
+# 9. Test d’appartenance d’un élément à une Liste
+C’est vérifier si un élément donné est présent dans la liste ou non.
+
+Pour ce faire on peut utiliser l’opérateur `in`.
+
+Syntaxe :
+```Python
+element in liste
+```
+Exemple 1 :
+```Python
+L = ['Youssef', 'Khadija', 'Soukaina', 'Ahmed']
+
+membre = 'Youssef' in L
+print(membre)
+
+print('Mohamed' in L)
+```
+Output :
+```Python
+True
+False
+```
+Exemple 2 :
+```Python
+L = ['Youssef', 'Khadija', 'Soukaina', 'Ahmed']
+
+print('Ali' not in L)
+```
+Output :
+```Python
+True
+```
+***
+# 10. Les fonctions min(), max(), sum() sur les Listes
+Dans cette section, on doit vérifier que la fonction `min()`, `max()` ou `sum()` est définie pour les éléments de la liste passée en paramètre sinon cela va engendre une erreur.
+
+* La fonction **`min()`** renvoie le **minimum** d’éléments d’une liste.
+
+Syntaxe :
+```Python
+min(liste)
+```
+Exemple :
+```Python
+L = [34, 63, 22, 10,40]
+
+print("Le plus petit nombre des éléments de la liste L est :",min(L))
+```
+Output :
+```Python
+Le plus petit nombre des éléments de la liste L est : 10
+```
+* La fonction **`max()`** renvoie le **maximum** d’éléments d’une liste.
+
+Syntaxe :
+```Python
+max(liste)
+```
+Exemple :
+```Python
+L = [34, 63, 22, 10,40]
+
+print("Le plus grand nombre des éléments de la liste L est :",max(L))
+```
+Output :
+```Python
+Le plus grand nombre des éléments de la liste L est : 63
+```
+* La fonction **`sum()`** renvoie la **somme** d’éléments d’une liste.
+
+Syntaxe :
+```Python
+sum(liste)
+```
+Exemple :
+```Python
+L = [1,4,3]
+
+print("La somme des éléments de la liste L est :",sum(L))
+```
+Output :
+```Python
+La somme des elements de la liste L est : 8
+```
