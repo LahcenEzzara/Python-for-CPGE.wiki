@@ -605,3 +605,74 @@ Output :
 ```Python
 0
 ```
+
+***
+# 17. Liste de Listes
+## 17.1. Notion de Liste de Listes
+Une **liste de listes** est une structure de données qui contient plusieurs listes imbriquées les unes dans les autres. Chaque liste interne peut contenir des éléments de différents types (nombres, chaînes de caractères, etc.), y compris d'autres listes.
+
+Syntaxe :
+```Python
+liste=[[x1, x2, ...], [x3, x4, ...], [x5, x6, ...], ...]
+```
+Exemple :
+```Python
+# une liste qui contient les listes des groupes d'une classe
+
+Groupes = [["Amina", "Fatima"], ["Mohammed", "Youssef"], ["Sara", "Naima"], ["Karim", "Ahmed"], ["Hajar", "Loubna"], ["Mounir", "Abdelatif"]]
+```
+***
+## 17.2. Accès aux éléments d’une Liste de Listes
+Il faut noter que les éléments de la liste Groupes sont des listes alors pour accéder la première liste on utilise Groupes[0] :
+```Python
+Groupes = [["Amina", "Fatima"], ["Mohammed", "Youssef"], ["Sara", "Naima"], ["Karim", "Ahmed"], ["Hajar", "Loubna"], ["Mounir", "Abdelatif"]]
+print(Groupes[0])
+```
+Output :
+```Python
+['Amina', 'Fatima']
+```
+Pour accéder à un élément d’une liste interne en utilise `Groupes[i][j]`, par exemple accéder à `"Mohammed"` :
+```Python
+Groupes = [["Amina", "Fatima"], ["Mohammed", "Youssef"], ["Sara", "Naima"], ["Karim", "Ahmed"], ["Hajar", "Loubna"], ["Mounir", "Abdelatif"]]
+
+print(Groupes[1][0])
+```
+Output :
+```Python
+Mohammed
+```
+***
+# 18. Le Tranchage (Slicing)
+Le **Tranchage** de liste permet de sélectionner une partie d'une liste en utilisant des indices, cas en extrayant une partie de la liste originale.
+
+Syntaxe :
+```Python
+nouvelle_liste = liste[indice_debut:indice_fin:pas]
+```
+Remarque :
+
+L’élément d’indice indice_debut est inclus et indice_fin est exclu.
+
+Exemple 1 :
+```Python
+L = ['Youssef', 'Ali', 'Khadija', 'Youssef', 'Soukaina', 'Ahmed']
+
+M = L[1:4]
+print(M)
+```
+Output :
+```Python
+['Ali', 'Khadija', 'Youssef']
+```
+Exemple 2 :
+```Python
+L = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+
+print(L[1:7:2])
+```
+Output :
+```Python
+[1, 3, 5]
+```
+Résumé :
