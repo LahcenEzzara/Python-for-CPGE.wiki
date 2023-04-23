@@ -1,17 +1,18 @@
-Notion de Liste
-
+# 1. Notion de List
 Les variables ne permettent de stocker qu'une seule donnée à la fois.
-Alors afin de stocker plusieurs données en une même variable, on fait appel aux structures de données.
 
-Une liste est une structure de données qui contient une série de valeurs.
+Alors afin de stocker plusieurs données en une même variable, on fait appel aux **structures de données**.
+
+Une **liste** est une structure de données qui contient une **série de valeurs**.
+
 En Python, une liste peut contenir des valeurs de types différents.
 
 Exemple :
-
+```Python
 # Une liste Age qui contient l’âge de chacun des étudiants d'une classe
 
 Age = [20, 19, 21, 20, 19, 20, 20, 20]
-
+```
 Remarque :
 Le nombre d’élément d’une liste s’appelle la longueur de la liste.
 
