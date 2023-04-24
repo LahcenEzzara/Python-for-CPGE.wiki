@@ -273,3 +273,129 @@ Output :
 ```Python
 Bonjour python
 ```
+# 10. Conversion d'un nombre en chaîne de caractères
+On peut utiliser la fonction ``str()`` pour convertir un nombre en une chaîne de caractères.
+
+Syntaxe :
+```Python
+chaine = str(nombre)
+```
+Exemple :
+```Python
+age = 32
+age_chaine = str(age)
+print(type(age_chaine))
+```
+Output :
+```Python
+<class 'str'>
+```
+# 11. Conversion d'une chaîne de caractères en une liste
+La méthode `split()` retourne une liste de sous-chaînes d’une chaîne de caractères, elle découpe la chaîne en plusieurs éléments, en basant sur séparateur par défaut n'importe quelle combinaison d'espace blanc.
+
+Syntaxe :
+```Python
+liste = chaine.split()
+```
+Exemple 1 :
+```Python
+information = "Python est un langage de programmation de haut niveau"
+Mots = information.split()
+print(Mots)
+```
+Output :
+```Python
+['Python', 'est', 'un', 'langage', 'de', 'programmation', 'de', 'haut', 'niveau']
+```
+Exemple 2 :
+```Python
+information = "Python,est un langage de programmation,de haut niveau"
+Mots = information.split(',')
+print(Mots)
+```
+Output :
+```Python
+['Python', 'est un langage de programmation', 'de haut niveau']
+```
+# 12. Conversion d'une liste de caractères en chaîne de caractères
+La méthode `join()` permet de joindre une liste de chaînes de caractères en une seule chaîne de caractères, en spécifiant un séparateur entre les éléments de la liste.
+
+Syntaxe :
+```Python
+chaine = "separateur".join(liste)
+```
+Exemple 1 :
+```Python
+Mots = ['Python', 'est', 'un', 'langage', 'de', 'programmation', 'de', 'haut', 'niveau']
+information = ' '.join(Mots)
+print(information)
+```
+Output :
+```Python
+Python est un langage de programmation de haut niveau
+```
+Exemple 2 :
+```Python
+Mots = ['Python', 'est', 'un', 'langage', 'de', 'programmation', 'de', 'haut', 'niveau']
+information = ','.join(Mots)
+print(information)
+```
+Output :
+```Python
+Python,est,un,langage,de,programmation,de,haut,niveau
+```
+# 13. Remplacement d’une sous-chaîne par une autre
+La méthode `replace()` permet de remplacer toutes les occurrences d'une sous-chaîne donnée dans une chaîne de caractères par une autre sous-chaîne donnée en retournant une nouvelle chaîne de caractères qui est une copie de la chaîne d'origine avec les modifications citées.
+
+Syntaxe :
+```Python
+nouvelle_chaine = chaîne.replace(sous_chaine1,sous_chaine2)
+```
+Exemple :
+```Python
+information = "PHP est un langage de programmation, PHP est de haut niveau"
+remarque = information.replace('PHP','Python')
+print(remarque)
+```
+Output :
+```Python
+Python est un langage de programmation, Python est de haut niveau
+```
+# 14. Suppression des espaces et des caractères de saut de ligne des bords d’une chaîne de caractères
+La méthode `strip()` permet de supprimer les espaces et les caractères de saut de ligne en début et en fin de chaîne de caractères.
+
+Syntaxe :
+```Python
+nouvelle_chaine = chaine.strip()
+```
+Exemple :
+```Python
+Hello = " Bonjour Python\n"
+New_Hello = Hello.strip()
+print(Hello)
+print(New_Hello)
+```
+Output :
+```Python
+ Bonjour Python
+
+Bonjour Python
+```
+# 15. Tranchage
+Le **Tranchage** d’une chaîne de caractères permet de sélectionner une partie d'une liste en utilisant des indices, en faisant extraire une partie de la liste originale.
+
+Syntaxe :
+```Python
+nouvelle_chaine = chaine[indice_debut:indice_fin:pas]
+```
+Exemple :
+```Python
+Hello = "Bonjour Python"
+
+Nom = Hello[8:]
+print(Nom)
+```
+Output :
+```Python
+Python
+```
