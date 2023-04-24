@@ -644,7 +644,7 @@ Mohammed
 ```
 ***
 # 18. Le Tranchage (Slicing)
-Le **Tranchage** de liste permet de sélectionner une partie d'une liste en utilisant des indices, cas en extrayant une partie de la liste originale.
+Le **Tranchage** de liste permet de sélectionner une partie d'une liste en utilisant des indices, en extrayant une partie de la liste originale.
 
 Syntaxe :
 ```Python
