@@ -83,3 +83,79 @@ o
 n
 !
 ```
+## 3.4. Parcours d’une chaîne de caractères par élément
+Exemple :
+```Python
+Hello = "Bonjour Python!"
+
+# On remarque que cette chaîne est de longueur : 15
+
+for x in Hello :
+    print(x)
+```
+Output:
+```Python
+B
+o
+n
+j
+o
+u
+r
+
+P
+y
+t
+h
+o
+n
+!
+```
+# 4. Concaténation de chaînes de caractères
+
+Syntaxe :
+```Python
+nouvelle_chaine = chaine1 + chaine2
+```
+Exemple :
+```Python
+Hel = "Bonjour"
+lo = "Python"
+Hello = Hel + lo
+print(Hello)
+```
+output :
+```
+BonjourPython
+```
+# 5. Duplication d’une chaîne de caractère
+
+Exemple :
+```Python
+Hello = 'Hello'
+Hello3 = Hello*3
+print(Hello3)
+```
+Output :
+```Python
+HelloHelloHello
+```
+# 6. Longueur d’une chaîne de caractère
+La longueur d’une chaîne de caractères est son nombre d’éléments.
+
+La fonction len() renvoie la longueur de la chaîne de caractères qu’on lui passe en paramètre.
+
+Syntaxe :
+```Python
+len(chaine)
+```
+Exemple :
+```Python
+Hello = 'Bonjour'
+
+print(len(Hello))
+```
+Output :
+```Python
+7
+```
