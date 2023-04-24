@@ -399,3 +399,24 @@ Output :
 ```Python
 Python
 ```
+
+Résumé :
+
+|Instruction|Description|
+|:---|:---|
+|ch1 + ch2|Concaténation des deux chaines ch1 et ch2|
+|ch * n|Duplication de la chaine ch n fois|
+|ch[i]|Accéder à l’élément d’indice i dans la chaine ch|
+|len(ch)|Renvoi de la langueur de la chaine ch|
+|ch.index(x)|Renvoi de l’indice de l’élément x dans la chaine ch|
+|ch.find(sch)|Recherche de la sous-chaine sch dans la chaine ch|
+|ch.count(sch)|Renvoi du nombre d’occurrences de sch dans la chaine ch|
+|ch.lower()|Renvoi de ch en minuscule|
+|ch.upper()|Renvoi de ch en majuscule|
+|ch. capitalize()|Capitalisation de la chaine ch|
+|str(n)|Conversion du nombre n en chaine|
+|ch.splite()|Conversion de la chaine ch en liste|
+|ch.join(l)|Conversion de la liste L en chaine|
+|ch.replace(ch1,ch2)|Renvoi d’une chaine dont on a remplacé la sous-chaine ch1 en ch2 dans la chaine ch|
+|ch.strip()|Suppression d’espaces et caractères de saut de ligne de la chaine ch|
+|ch[i :j :pas]|Tranche de ch|
