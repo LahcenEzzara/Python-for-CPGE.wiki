@@ -1,3 +1,5 @@
 Formation Python
+
 By Python for CPGE
-Instructor : [**Lahcen Ezzara**](LahcenEzzara.github.io)
+
+Instructor : [ **Lahcen Ezzara** ](LahcenEzzara.github.io)
