@@ -1,2 +1,3 @@
-Formation Python<br>
-By **Lahcen Ezzara**
+Formation Python
+By Python for CPGE
+Instructor : [**Lahcen Ezzara**](LahcenEzzara.github.io)
