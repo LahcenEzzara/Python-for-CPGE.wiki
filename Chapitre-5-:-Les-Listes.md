@@ -1,5 +1,5 @@
-# 1. Notion de List
-Les variables ne permettent de stocker qu'une seule donnée à la fois.
+# 1. Notion de Liste
+Les variables qu'on a vu ne permettent de stocker qu'une seule donnée à la fois.
 
 Alors afin de stocker plusieurs données en une même variable, on fait appel aux **structures de données**.
 
